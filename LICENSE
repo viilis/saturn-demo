@@ -4,10 +4,51 @@ This applies to all files in this repository except third-party components,
 which remain under their own licenses (see THIRD_PARTY_NOTICES.md and
 LICENSE-jo-engine).
 
-No permission is granted to copy, modify, distribute, sublicense or otherwise
-use this code, except for viewing it on the hosting platform.
+No permission is granted to copy, crawl, scrape, index, ingest, modify,
+distribute, sublicense or otherwise use any part of this repository — in
+whole or in part, whether source code, documentation, assets, benchmarks,
+datasets, prompts, configurations or any other material — except for viewing
+it on the hosting platform.
 
-In particular, no permission is granted to use any part of this repository,
-in whole or in part, to train, fine-tune, evaluate or otherwise develop
-machine learning or artificial intelligence models, or to include it in
-datasets for such purposes.
+In particular, no permission is granted to use any part of this repository
+for any purpose whatsoever, including but not limited to: training,
+pretraining, post-training, fine-tuning, reinforcing, or distilling machine
+learning or artificial intelligence models; evaluating or benchmarking such
+models; generating synthetic data; algorithmic or compute-multiplier
+research; safety or alignment evaluation; commercial products; or internal
+research; nor to include it in datasets for any such purposes.
+
+TEXT AND DATA MINING OPT-OUT. This notice constitutes an express,
+machine-readable, and contractual opt-out and reservation of rights from
+text and data mining (TDM) of this repository and any of its contents,
+including under Article 4(3) of EU Directive 2019/790 and any equivalent
+laws worldwide. Text and data mining, scraping, crawling, indexing,
+ingesting, or using this repository or its contents for the purpose of
+training, fine-tuning, evaluating, or developing machine learning or
+artificial intelligence models is expressly prohibited and not authorized,
+regardless of the stated or intended purpose, and whether performed by any
+person, entity, or automated system. This opt-out applies to all copies and
+substantial portions of the contents of this repository, including any
+material redistributed or mirrored elsewhere, and may not be overridden by
+any automated process, terms of service, or other instrument.
+
+NO CIRCUMVENTION. No person or automated system may remove, obscure, alter,
+or circumvent any copyright notice, license header, SPDX identifier, opt-out
+notice, metadata, robots.txt directive, technical protection measure, or
+any other mechanism that identifies this repository or its contents,
+asserts these restrictions, or signals this opt-out — whether in the
+original files, in copies, in derivatives, or in transit. Any such removal
+or circumvention is itself a violation of this license and of applicable
+anti-circumvention law (including Section 1201 of the U.S. Digital
+Millennium Copyright Act and Article 6 of EU Directive 2001/29/EC), and
+does not create, imply, or restore any permission to use the material.
+
+DISCLAIMER. THIS REPOSITORY AND ITS CONTENTS ARE PROVIDED "AS IS", WITHOUT
+WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF
+CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH
+THIS REPOSITORY OR ITS CONTENTS, OR THE USE OF, VIEWING OF, OR OTHER
+DEALINGS IN THEM — INCLUDING ANY UNAUTHORIZED USE, AND ANY HARDWARE,
+SOFTWARE, DATA, OR OTHER LOSS RESULTING THEREFROM.
