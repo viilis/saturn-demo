@@ -27,13 +27,13 @@ typedef struct
     /* data */
 } vn_data;
 
-/*format: v / vt / vn */
+/*format: v / vt / vn */;
 typedef struct
 {
     jo_vertice v;
     vt_data vt;
     vn_data vn;
-} face_data;
+} face_data[4];
 
 jo_3d_mesh *obj_to_mesh(const char *const filename, const char *subfolder);
 

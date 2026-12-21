@@ -62,8 +62,8 @@ void draw(void) {
         jo_3d_mesh_draw(otm);
     }
     jo_3d_pop_matrix();
-    jo_printf(0, 20, "Polygon count: %d  ", jo_3d_get_polygon_count());
-    jo_printf(0, 21, "Sprite usage: %d", jo_sprite_usage_percent());
+    // jo_printf(0, 20, "Polygon count: %d  ", jo_3d_get_polygon_count());
+    // jo_printf(0, 21, "Sprite usage: %d", jo_sprite_usage_percent());
 }
 
 void update(void) {
